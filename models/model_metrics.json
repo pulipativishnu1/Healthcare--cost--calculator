@@ -1,0 +1,48 @@
+{
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region_northeast",
+    "region_northwest",
+    "region_southeast",
+    "region_southwest"
+  ],
+  "train_rows": 1069,
+  "test_rows": 268,
+  "linear_regression": {
+    "mae": 4177.5,
+    "rmse": 5956.88,
+    "r2": 0.8069,
+    "intercept": -11563.71,
+    "coefficients": {
+      "age": 248.2003,
+      "sex": -103.2438,
+      "bmi": 318.6956,
+      "children": 533.2722,
+      "smoker": 23077.6841,
+      "region_northeast": 472.6673,
+      "region_northwest": 80.8793,
+      "region_southeast": -366.635,
+      "region_southwest": -186.9115
+    }
+  },
+  "random_forest": {
+    "mae": 2526.8,
+    "rmse": 4591.98,
+    "r2": 0.8852,
+    "feature_importances": {
+      "age": 0.1373,
+      "sex": 0.0071,
+      "bmi": 0.2136,
+      "children": 0.0229,
+      "smoker": 0.5993,
+      "region_northeast": 0.0048,
+      "region_northwest": 0.0059,
+      "region_southeast": 0.0054,
+      "region_southwest": 0.0038
+    }
+  }
+}
